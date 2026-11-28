@@ -1,64 +1,66 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Matheus Alves, desenvolvedor full stack em formação, de Recife (PE)" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
+  <img src="assets/banner-dark.png" width="100%" alt="matheus alves, desenvolvedor full stack em formação, de Recife (PE)" />
+</picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/matheus-alvescds"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:contato.macds@gmail.com"><img src="assets/btn-email.svg" height="52" alt="E-mail" /></a>
+  <a href="https://linkedin.com/in/matheus-alvescds">linkedin</a> &nbsp;·&nbsp;
+  <a href="mailto:contato.macds@gmail.com">contato.macds@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://behance.net/matheusalvescds">behance</a>
 </p>
+
+## sobre
+
+Construo aplicações web com React, TypeScript e Java, e levo IA para dentro do produto: integração de LLMs, RAG e prompt engineering. Curso Análise e Desenvolvimento de Sistemas na FICR, em Recife. Estou aberto a estágio.
+
+## conquistas
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/conquistas-light.png" />
+  <img src="assets/conquistas-dark.png" width="100%" alt="Em 2026: top 5 no HackaBusiness da Avanade, entre 50 equipes; 4º lugar na final nacional do HACKTUDO, entre 227 equipes; 8º lugar no ranking estadual do NASA Space Apps Challenge" />
+</picture>
+
+## projetos
+
+<a href="https://front-end-saude-plus.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/projeto-saude-light.png" />
+  <img src="assets/projeto-saude-dark.png" width="100%" alt="saúde plus: projeto do HackaBusiness da Avanade, feito com Next.js, TypeScript, Gemini e RAG" />
+</picture>
+</a>
+
+Assistente de compra com IA para farmácias online. Entende o pedido em linguagem natural, aplica salvaguardas de saúde e monta o kit na cesta. Fiz o front-end e fui Scrum Master do time.
+[demo](https://front-end-saude-plus.vercel.app/) · [código](https://github.com/MiguelAR098/saude-plus)
 
 <br />
 
-<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim" />
-<img src="assets/sobre.svg" width="100%" alt="Desenvolvedor full stack em formação, estudante de ADS na FICR, com foco em React, TypeScript, Java e IA aplicada" />
+<a href="https://ankerona.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/projeto-ankerona-light.png" />
+  <img src="assets/projeto-ankerona-dark.png" width="100%" alt="ankerona: projeto do NASA Space Apps Challenge, feito com TypeScript, Phaser e Vercel" />
+</picture>
+</a>
 
-<br /><br />
+Jogo 2D em pixel art com dados reais das missões da NASA. Sobrevivência e exploração na Cratera Gale, em Marte.
+[demo](https://ankerona.vercel.app) · [código](https://github.com/matheusalvescds/Ankerona)
 
-<img src="assets/sec-conquistas.svg" width="100%" alt="Conquistas" />
-<img src="assets/conquistas.svg" width="100%" alt="Top 5 no HackaBusiness 2026 (Avanade), 4º lugar no HACKTUDO 2026 e 8º lugar estadual no NASA Space Apps Challenge" />
+### outros projetos
 
-<br /><br />
+| projeto | o que é | links |
+|---|---|---|
+| **raíz** | Rede de alerta para áreas de risco do Recife, com IA multimodal. Hackathon APONTI | [demo](http://frontend-alpha-lac-21.vercel.app/) · [código](https://github.com/luizsen4/Hackthon-APONTI) |
+| **uphub** | Plataforma full stack de oportunidades. Residência do Porto Digital | [demo](https://uphub.umcaranormale.workers.dev/) · [código](https://github.com/umcaranormale-bot/UpHub) |
+| **deu aula** | App de vídeos curtos educacionais feitos por alunos. 4º lugar no HACKTUDO | [demo](https://matheusalvescds.github.io/Deu_Aula/) · [código](https://github.com/matheusalvescds/Deu_Aula) |
+| **finanças pro** | Plataforma de investimentos com cotações em tempo real | [demo](https://matheusalvescds.github.io/financas-pro/) · [código](https://github.com/matheusalvescds/financas-pro) |
 
-<img src="assets/sec-projetos.svg" width="100%" alt="Projetos em destaque" />
+## stack
 
-<p align="center">
-  <a href="https://front-end-saude-plus.vercel.app/"><img src="assets/p-saude-plus.svg" width="49%" alt="Saúde Plus" /></a>
-  <a href="https://ankerona.vercel.app"><img src="assets/p-ankerona.svg" width="49%" alt="ANKERONA" /></a>
-</p>
-<p align="center">
-  <a href="https://frontend-alpha-lac-21.vercel.app/"><img src="assets/p-raiz.svg" width="49%" alt="RAÍZ" /></a>
-  <a href="https://uphub.umcaranormale.workers.dev/"><img src="assets/p-uphub.svg" width="49%" alt="UpHub" /></a>
-</p>
-<p align="center">
-  <a href="https://matheusalvescds.github.io/Deu_Aula/"><img src="assets/p-deu-aula.svg" width="49%" alt="Deu Aula" /></a>
-  <a href="https://matheusalvescds.github.io/financas-pro/"><img src="assets/p-financas-pro.svg" width="49%" alt="Finanças Pro" /></a>
-</p>
-
-<p align="center">
-  <sub>
-    <b>Código:</b>
-    <a href="https://github.com/MiguelAR098/saude-plus">Saúde Plus</a> ·
-    <a href="https://github.com/matheusalvescds/Ankerona">ANKERONA</a> ·
-    <a href="https://github.com/luizsen4/Hackthon-APONTI">RAÍZ</a> ·
-    <a href="https://github.com/umcaranormale-bot/UpHub">UpHub</a> ·
-    <a href="https://github.com/matheusalvescds/Deu_Aula">Deu Aula</a> ·
-    <a href="https://github.com/matheusalvescds/financas-pro">Finanças Pro</a>
-  </sub>
-</p>
+**front-end** &nbsp; `react` `typescript` `next.js` `javascript` `html` `css` `tailwind`<br />
+**back-end e dados** &nbsp; `java` `spring boot` `mysql`<br />
+**ia** &nbsp; `integração de llms` `rag` `prompt engineering`<br />
+**ferramentas** &nbsp; `git` `github` `figma` `scrum`<br />
+**estudando agora** &nbsp; `c#` `.net` `azure`
 
 <br />
 
-<img src="assets/sec-stack.svg" width="100%" alt="Stack" />
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,js,html,css,tailwind,java,spring,mysql,git,github,figma&perline=13" alt="React, TypeScript, Next.js, JavaScript, HTML, CSS, Tailwind, Java, Spring Boot, MySQL, Git, GitHub e Figma" />
-</p>
-<p align="center">
-  <sub>estudando agora</sub><br />
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure" alt="C#, .NET e Azure" />
-</p>
-
-<br />
-
-<img src="assets/footer.svg" width="100%" alt="Sempre aprendendo, construindo e evoluindo" />
+<p align="center"><sub>macds · recife, 2026</sub></p>
