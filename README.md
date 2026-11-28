@@ -57,7 +57,7 @@ Jogo 2D em pixel art com dados reais das missões da NASA. Sobrevivência e expl
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img src="assets/stack-dark.svg" width="100%" alt="Front-end: React, TypeScript, Next.js, JavaScript, HTML, CSS e Tailwind. Back-end e dados: Java, Spring Boot e MySQL. IA: Gemini, integração de LLMs, RAG e prompt engineering. Ferramentas: Git, GitHub, Figma e Vercel. Estudando agora: C#, .NET e Azure" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Front-end: React, TypeScript, Next.js, JavaScript, HTML, CSS e Tailwind. Back-end e dados: Java, Spring Boot e MySQL. IA: Claude, Codex, Gemini, integração de LLMs, RAG e prompt engineering. Ferramentas: Git, GitHub, Figma e Vercel. Estudando agora: C#, .NET e Azure" />
 </picture>
 
 <br />
