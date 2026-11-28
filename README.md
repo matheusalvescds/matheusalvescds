@@ -1,29 +1,64 @@
-# Olá, eu sou o Matheus 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Matheus Alves, desenvolvedor full stack em formação, de Recife (PE)" />
+</p>
 
-Desenvolvedor full stack em formação, de Recife (PE). Curso Análise e Desenvolvimento de Sistemas na FICR e construo aplicações web com React, TypeScript e Java, aplicando IA em produtos reais.
+<p align="center">
+  <a href="https://linkedin.com/in/matheus-alvescds"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:contato.macds@gmail.com"><img src="assets/btn-email.svg" height="52" alt="E-mail" /></a>
+</p>
 
-Em 2026, participei de cinco hackathons: **Top 5 no HackaBusiness (Avanade)**, **4º lugar no HACKTUDO** e **8º lugar estadual no NASA Space Apps Challenge**.
+<br />
 
-## 🚀 Projetos em destaque
+<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim" />
+<img src="assets/sobre.svg" width="100%" alt="Desenvolvedor full stack em formação, estudante de ADS na FICR, com foco em React, TypeScript, Java e IA aplicada" />
 
-| Projeto | O que é | Links |
-|---|---|---|
-| **Saúde Plus** | Assistente de compra com IA para farmácias (Gemini + RAG), feito no HackaBusiness | [Demo](https://front-end-saude-plus.vercel.app/) · [Código](https://github.com/MiguelAR098/saude-plus) |
-| **ANKERONA** | Jogo 2D com dados reais da NASA sobre Marte, em TypeScript e Phaser | [Demo](https://ankerona.vercel.app) · [Código](https://github.com/matheusalvescds/Ankerona) |
-| **RAÍZ** | Rede de alerta para áreas de risco do Recife, com IA multimodal | [Demo](https://frontend-alpha-lac-21.vercel.app/) · [Código](https://github.com/luizsen4/Hackthon-APONTI) |
-| **UpHub** | Plataforma full stack de oportunidades, feita na Residência do Porto Digital | [Demo](https://uphub.umcaranormale.workers.dev/) · [Código](https://github.com/umcaranormale-bot/UpHub) |
-| **Deu Aula** | App de vídeos curtos educacionais feitos por alunos, 4º lugar no HACKTUDO | [Demo](https://matheusalvescds.github.io/Deu_Aula/) · [Código](https://github.com/matheusalvescds/Deu_Aula) |
-| **Finanças Pro** | Plataforma de investimentos com cotações em tempo real | [Demo](https://matheusalvescds.github.io/financas-pro/) · [Código](https://github.com/matheusalvescds/financas-pro) |
+<br /><br />
 
-## 🛠️ Tecnologias
+<img src="assets/sec-conquistas.svg" width="100%" alt="Conquistas" />
+<img src="assets/conquistas.svg" width="100%" alt="Top 5 no HackaBusiness 2026 (Avanade), 4º lugar no HACKTUDO 2026 e 8º lugar estadual no NASA Space Apps Challenge" />
 
-**Front-end:** React · TypeScript · Next.js · JavaScript · HTML · CSS  
-**Back-end e dados:** Java · Spring Boot · SQL  
-**IA:** integração de LLMs · RAG · prompt engineering  
-**Ferramentas:** Git · GitHub · Figma · Scrum
+<br /><br />
 
-**Estudando agora:** Java com Spring Boot, C# e Azure
+<img src="assets/sec-projetos.svg" width="100%" alt="Projetos em destaque" />
 
-## 📫 Contato
+<p align="center">
+  <a href="https://front-end-saude-plus.vercel.app/"><img src="assets/p-saude-plus.svg" width="49%" alt="Saúde Plus" /></a>
+  <a href="https://ankerona.vercel.app"><img src="assets/p-ankerona.svg" width="49%" alt="ANKERONA" /></a>
+</p>
+<p align="center">
+  <a href="https://frontend-alpha-lac-21.vercel.app/"><img src="assets/p-raiz.svg" width="49%" alt="RAÍZ" /></a>
+  <a href="https://uphub.umcaranormale.workers.dev/"><img src="assets/p-uphub.svg" width="49%" alt="UpHub" /></a>
+</p>
+<p align="center">
+  <a href="https://matheusalvescds.github.io/Deu_Aula/"><img src="assets/p-deu-aula.svg" width="49%" alt="Deu Aula" /></a>
+  <a href="https://matheusalvescds.github.io/financas-pro/"><img src="assets/p-financas-pro.svg" width="49%" alt="Finanças Pro" /></a>
+</p>
 
-[LinkedIn](https://linkedin.com/in/matheus-alvescds) · contato.macds@gmail.com
+<p align="center">
+  <sub>
+    <b>Código:</b>
+    <a href="https://github.com/MiguelAR098/saude-plus">Saúde Plus</a> ·
+    <a href="https://github.com/matheusalvescds/Ankerona">ANKERONA</a> ·
+    <a href="https://github.com/luizsen4/Hackthon-APONTI">RAÍZ</a> ·
+    <a href="https://github.com/umcaranormale-bot/UpHub">UpHub</a> ·
+    <a href="https://github.com/matheusalvescds/Deu_Aula">Deu Aula</a> ·
+    <a href="https://github.com/matheusalvescds/financas-pro">Finanças Pro</a>
+  </sub>
+</p>
+
+<br />
+
+<img src="assets/sec-stack.svg" width="100%" alt="Stack" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,js,html,css,tailwind,java,spring,mysql,git,github,figma&perline=13" alt="React, TypeScript, Next.js, JavaScript, HTML, CSS, Tailwind, Java, Spring Boot, MySQL, Git, GitHub e Figma" />
+</p>
+<p align="center">
+  <sub>estudando agora</sub><br />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure" alt="C#, .NET e Azure" />
+</p>
+
+<br />
+
+<img src="assets/footer.svg" width="100%" alt="Sempre aprendendo, construindo e evoluindo" />
