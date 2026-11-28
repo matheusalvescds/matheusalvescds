@@ -46,18 +46,19 @@ Jogo 2D em pixel art com dados reais das missões da NASA. Sobrevivência e expl
 
 ### outros projetos
 
-| projeto | o que é | links |
-|---|---|---|
-| **raíz** | Rede de alerta para áreas de risco do Recife, com IA multimodal. Hackathon APONTI | [demo](http://frontend-alpha-lac-21.vercel.app/) · [código](https://github.com/luizsen4/Hackthon-APONTI) |
-| **uphub** | Plataforma full stack de oportunidades. Residência do Porto Digital | [demo](https://uphub.umcaranormale.workers.dev/) · [código](https://github.com/umcaranormale-bot/UpHub) |
-| **deu aula** | App de vídeos curtos educacionais feitos por alunos. 4º lugar no HACKTUDO | [demo](https://matheusalvescds.github.io/Deu_Aula/) · [código](https://github.com/matheusalvescds/Deu_Aula) |
-| **finanças pro** | Plataforma de investimentos com cotações em tempo real | [demo](https://matheusalvescds.github.io/financas-pro/) · [código](https://github.com/matheusalvescds/financas-pro) |
+<p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/term-head-light.svg" /><img src="assets/term-head-dark.svg" width="100%" alt="terminal: ls -l ~/projetos/outros" /></picture><br />
+<a href="http://frontend-alpha-lac-21.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-raiz-light.svg" /><img src="assets/term-raiz-dark.svg" width="82.2%" alt="raíz: rede de alerta para áreas de risco do Recife, com IA multimodal. Hackathon APONTI. Abrir demo" /></picture></a> <a href="https://github.com/luizsen4/Hackthon-APONTI"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-raiz-code-light.svg" /><img src="assets/term-raiz-code-dark.svg" width="16.6%" alt="Código de raíz" /></picture></a><br />
+<a href="https://uphub.umcaranormale.workers.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-uphub-light.svg" /><img src="assets/term-uphub-dark.svg" width="82.2%" alt="uphub: plataforma full stack de oportunidades. Residência Porto Digital. Abrir demo" /></picture></a> <a href="https://github.com/umcaranormale-bot/UpHub"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-uphub-code-light.svg" /><img src="assets/term-uphub-code-dark.svg" width="16.6%" alt="Código de uphub" /></picture></a><br />
+<a href="https://matheusalvescds.github.io/Deu_Aula/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-deu-aula-light.svg" /><img src="assets/term-deu-aula-dark.svg" width="82.2%" alt="deu aula: app de vídeos curtos educacionais feitos por alunos. 4º lugar no HACKTUDO. Abrir demo" /></picture></a> <a href="https://github.com/matheusalvescds/Deu_Aula"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-deu-aula-code-light.svg" /><img src="assets/term-deu-aula-code-dark.svg" width="16.6%" alt="Código de deu aula" /></picture></a><br />
+<a href="https://matheusalvescds.github.io/financas-pro/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-financas-pro-light.svg" /><img src="assets/term-financas-pro-dark.svg" width="82.2%" alt="finanças pro: plataforma de investimentos com cotações em tempo real. Abrir demo" /></picture></a> <a href="https://github.com/matheusalvescds/financas-pro"><picture><source media="(prefers-color-scheme: light)" srcset="assets/term-financas-pro-code-light.svg" /><img src="assets/term-financas-pro-code-dark.svg" width="16.6%" alt="Código de finanças pro" /></picture></a><br />
+</p>
 
 ## stack
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img src="assets/stack-dark.svg" width="100%" alt="Front-end: React, TypeScript, Next.js, JavaScript, HTML, CSS e Tailwind. Back-end e dados: Java, Spring Boot e MySQL. IA: Claude, Codex, Gemini, integração de LLMs, RAG e prompt engineering. Ferramentas: Git, GitHub, Figma e Vercel. Estudando agora: C#, .NET e Azure" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Front-end: React, TypeScript, Next.js, JavaScript, HTML, CSS e Tailwind. Back-end e dados: Java, Spring Boot, MySQL e Supabase. IA: Claude, Codex, Gemini, integração de LLMs, RAG e prompt engineering. Ferramentas: Git, GitHub, Figma e Vercel. Estudando agora: C#, .NET e Azure" />
 </picture>
 
 <br />
