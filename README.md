@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
-  <img src="assets/banner-dark.png" width="100%" alt="matheus alves, desenvolvedor full stack em formação, de Recife (PE)" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-dark.svg" width="100%" alt="matheus alves, desenvolvedor full stack em formação, de Recife (PE)" />
 </picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/matheus-alvescds">linkedin</a> &nbsp;·&nbsp;
-  <a href="mailto:contato.macds@gmail.com">contato.macds@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://behance.net/matheusalvescds">behance</a>
+  <a href="https://linkedin.com/in/matheus-alvescds"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg" /><img src="assets/btn-linkedin-dark.svg" height="52" alt="LinkedIn" /></picture></a>
+  <a href="https://behance.net/matheusalvescds"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-behance-light.svg" /><img src="assets/btn-behance-dark.svg" height="52" alt="Behance" /></picture></a>
+  <a href="mailto:contato.macds@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-e-mail-light.svg" /><img src="assets/btn-e-mail-dark.svg" height="52" alt="E-mail: contato.macds@gmail.com" /></picture></a>
 </p>
 
 ## sobre
@@ -55,11 +55,10 @@ Jogo 2D em pixel art com dados reais das missões da NASA. Sobrevivência e expl
 
 ## stack
 
-**front-end** &nbsp; `react` `typescript` `next.js` `javascript` `html` `css` `tailwind`<br />
-**back-end e dados** &nbsp; `java` `spring boot` `mysql`<br />
-**ia** &nbsp; `integração de llms` `rag` `prompt engineering`<br />
-**ferramentas** &nbsp; `git` `github` `figma` `scrum`<br />
-**estudando agora** &nbsp; `c#` `.net` `azure`
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Front-end: React, TypeScript, Next.js, JavaScript, HTML, CSS e Tailwind. Back-end e dados: Java, Spring Boot e MySQL. IA: Gemini, integração de LLMs, RAG e prompt engineering. Ferramentas: Git, GitHub, Figma e Vercel. Estudando agora: C#, .NET e Azure" />
+</picture>
 
 <br />
 
